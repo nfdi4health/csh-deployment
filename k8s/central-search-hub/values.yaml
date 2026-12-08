@@ -6,7 +6,7 @@ api:
   dataverse_admin_api_key:
   unblock_key:
 frontend:
-  userback_access_token:
+  feedbackServiceToken:
   seoRenderer:
     enabled: true
     canonicalBaseUrl: ""
