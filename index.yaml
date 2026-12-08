@@ -3,6 +3,16 @@ entries:
   central-search-hub:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-12-08T15:55:57.46420869Z"
+    description: A Helm chart to deploy the central search hub.
+    digest: 3ddb4db331e94157d2b1189d728591ff00fff70ea9d068d27ca02d371189994d
+    name: central-search-hub
+    type: application
+    urls:
+    - https://github.com/nfdi4health/csh-deployment/releases/download/central-search-hub-0.13.0/central-search-hub-0.13.0.tgz
+    version: 0.13.0
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-26T16:57:07.187384181Z"
     description: A Helm chart to deploy the central search hub.
     digest: f4e56fa3576c2affbcd85447b2e901fef3dbafd21d5098f5a055c8b66e564aa2
@@ -1109,4 +1119,4 @@ entries:
     urls:
     - https://github.com/nfdi4health/csh-deployment/releases/download/mica-0.0.1/mica-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-26T16:57:07.187573394Z"
+generated: "2026-12-08T15:55:57.464620795Z"
